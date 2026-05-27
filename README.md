@@ -54,7 +54,7 @@ Computer Science student at **Ain Shams University**, focused on backend systems
 
 ## ♦ Competitive Programming
 
-**Codeforces** · Specialist · Rating **1467** · 700+ problems solved
+**Codeforces** · Pupil · Rating **1367** · 700+ problems solved
 
 **LeetCode** · 250+ problems solved · focused on data structures and algorithm design
 
