@@ -57,7 +57,6 @@ Computer Science student at **Ain Shams University**, interested in backend syst
 [![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode)](https://leetcode.com/u/kevo-1/)
 [![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail)](mailto:kevin.bastawrous@gmail.com)
 
----
 
 <div align="center">
   †
